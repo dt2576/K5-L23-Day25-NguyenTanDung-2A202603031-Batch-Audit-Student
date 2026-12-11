@@ -4,3 +4,7 @@ lo3,box,Car,delete_box,pp_id=920,E6: khong co xe that,1,box prelabel ton tai,box
 lo3,box,Cyclist,delete_box,pp_id=548,E6: box phu len cay va khong thay Cyclist tren anh,1,box prelabel ton tai,box da xoa trong CVAT,pp_id=548
 lo3,box,Car,delete_box,pp_id=51,E6: khong co xe that,1,box prelabel ton tai,box da xoa trong CVAT,pp_id=51
 lo3,box,Cyclist,yaw,aligned_to_vehicle_heading,E1: huong box ban dau nguoc tren 90 do,1,huong box nguoc,huong box da chinh va luu,pp_id=212
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo4,box s04f07:p8,Car,drop,s04f07:p8,"E6 box ma lơ lửng, P4 soi vòng 2",1,"Car E2 0.267, n 135","Car E2 0.261, n 134",chờ P5 vòng 3
+lo4,box s02f06:p28,Cyclist,drop,s02f06:p28,"E6 box ma, P4 soi vòng 2",1,"Cyclist E2 0.467, n 30","Cyclist E2 0.448, n 29",chờ P5 vòng 3
+lo4,box s02f27:p7,Car,move_manual,dxy 0.38 m (kéo tay CVAT job 48),"E7 box trượt khỏi xe, P4 soi vòng 2",1,Car median offset 0.146 m,Car median offset 0.128 m,chờ P5 vòng 3
