@@ -83,3 +83,17 @@ Theo bảng nhóm đã cập nhật ngày 11/12/2026: https://nhom-1-day-25-batc
 - Bổ sung 11/12/2026 12:30 +0700: đối chiếu thống kê với P1, thống nhất thứ tự cột Bus/Truck và thêm tổng theo class. Giữ nguyên H1–H4, ngưỡng và ngân sách 40 lượt của bản đã push. Chỉ cập nhật trình bày/số tổng để bàn giao T3; chưa phân tích sâu Day25. Bản gốc được giữ trong commit `431bf8e`.
 
 Mọi thay đổi tiếp theo phải thêm thời gian thực, nội dung và lý do; giữ bản kế hoạch gốc trong Git.
+
+## 8. Bổ sung giải thích tiêu chí · P2 trả lời lo4 Car
+
+Ghi lúc 11/12/2026 21:39 +0700, sau khi đọc kết quả T3 để trả lời câu hỏi điều phối. Đây là giải thích cách áp dụng H2 đã chốt, không đổi ngưỡng, ngân sách hay kết luận script; không thay thế quan sát CVAT. Kế hoạch trước T3 vẫn được giữ nguyên ở các mục 1–6 và trong lịch sử Git.
+
+**Car nhỏ thật có scale không?** Không. Nếu quan sát cho thấy vật thực sự nhỏ và box khớp tâm, đáy, biên thân và hướng thì giữ hình học. Bảng 4.3 là tham chiếu sàng lọc; không phóng box để ép đạt khoảng kích thước. Nếu box cắt thân vật hoặc bao dư thì xem xét sửa đúng lỗi quan sát được, không suy scale cả lô từ một box.
+
+**Vì sao lo4 đang sát ngưỡng?** Theo `batch_report.json` T3, có 135 Car trên 6 frame, 100% ngoài Bảng 4.3. Trung vị L/W/H = 3,5398 / 1,4863 / 1,2741 m; peer = 4,0383 / 1,7367 / 1,49555 m. Chênh lệch tương đối của cả ba cạnh vẫn dưới 15% (cạnh cao gần nhất, khoảng 14,81%), nên không có cạnh nào đồng thời đạt điều kiện H2. Trạng thái `L-SIZE=no_warning` không chứng minh toàn bộ box đúng. Không nới ngưỡng để ép lo4 có cờ sau khi đã xem kết quả.
+
+**Cần bao nhiêu box làm bằng chứng?** Đối với đề xuất scale hàng loạt theo kế hoạch: đủ điều kiện định lượng H2 (ít nhất 20 box/class trên ít nhất 3 frame; ít nhất 60% ngoài bảng; một cạnh trung vị ngoài khoảng chuẩn và lệch trên 15% so peer), đồng thời kiểm thấy ít nhất **3 box Car sai kích thước cùng kiểu ở 3 frame khác nhau**. Bốn mẫu P1 gửi chỉ đủ cho phần kiểm trực quan nếu trong đó có ít nhất ba Car ở ba frame và quan sát thực sự xác nhận lỗi cùng kiểu. Nếu thấy Car nhỏ thật thì đó là phản chứng cho việc scale, không phải bằng chứng sửa. Không có đủ điều kiện thì chưa scale hàng loạt; nếu chỉ có lỗi lẻ thì xử lý từng box có bằng chứng và ghi log.
+
+**Xác minh sau sửa:** giữ bản gốc, ghi tham số và phạm vi vào fix_log, chạy lại chỉ số; người vòng 3 xem ít nhất **2 box khác** với mẫu dùng sửa. Hoàn tác nếu chỉ số xấu đi hoặc phát sinh lỗi mới. Mỗi lần mở, kể cả mở lại, phải được P3 ghi và tính trong ngân sách 40. Đối chiếu số thực tế với P3 trước khi mở; chưa có lượt mở lo4 nào được P2 thực hiện trong phiên này.
+
+**Phạm vi trách nhiệm:** P2 giải thích tiêu chí audit; P1 gửi box_id mẫu lo4 theo điều phối, P3 tạo audit_log và xác nhận ngân sách; P4 soi/sửa lo4, P5 xác minh lo4 theo bảng vòng. Bổ sung này không ghi nhận người nào đã soi, sửa hoặc QC xong.
