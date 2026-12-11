@@ -1,0 +1,2906 @@
+[
+  {
+    "lot": "lo1",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "population": {
+        "raw_n": 220,
+        "analyzed_n": 219,
+        "range_excluded": 1,
+        "source_frames": 6
+      },
+      "classes": {
+        "Car": {
+          "statistics": {
+            "n": 141,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.6269,
+            "base_deviation": 0.11309999999999998,
+            "median_lwh": [
+              4.0383,
+              1.728,
+              1.4882
+            ],
+            "outside_fraction": 0.425531914893617,
+            "ground_n": 131,
+            "ground_frames": 6,
+            "ground_excluded": 10,
+            "ground_coverage": 0.9290780141843972,
+            "ground_eligible": true,
+            "median_ground_delta": 0.06759149665832509,
+            "ground_positive_fraction": 0.22137404580152673,
+            "ground_negative_fraction": 0.16030534351145037,
+            "points_n": 103,
+            "points_frames": 6,
+            "points_excluded": 38,
+            "points_coverage": 0.7304964539007093,
+            "points_eligible": true,
+            "median_points": 56.0,
+            "median_offset_xy": [
+              -0.1584206848144536,
+              0.05302382659912119
+            ],
+            "median_offset_norm": 0.1670587907423435,
+            "offset_fraction": 0.912621359223301,
+            "axis_n": 83,
+            "axis_frames": 6,
+            "axis_excluded": 58,
+            "axis_eligible": true,
+            "axis_fraction": 0.0963855421686747,
+            "median_axis_error_deg": 6.721740555948642,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 141,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.2127659574468085,
+              0.05673758865248227,
+              0.05673758865248227,
+              0.20567375886524822,
+              0.15602836879432624,
+              0.04964539007092199,
+              0.05673758865248227,
+              0.20567375886524822
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 50,
+              "E3": 60,
+              "E4": 0,
+              "E5": 0,
+              "E6": 12,
+              "E7": 94,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.3546099290780142,
+              "E3": 0.425531914893617,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0851063829787234,
+              "E7": 0.6666666666666666,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.04115000000000024,
+              "margin": 0.07194999999999974,
+              "same_sign_ground_fraction": 0.22137404580152673
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                4.0191,
+                1.7367,
+                1.4955500000000002
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.14643068849830065,
+              "margin": 0.02062810224404285
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.10978690939400765,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Cyclist": {
+          "statistics": {
+            "n": 69,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.18295,
+            "base_deviation": 0.3770500000000001,
+            "median_lwh": [
+              1.8896,
+              0.6954,
+              1.7532
+            ],
+            "outside_fraction": 0.07246376811594203,
+            "ground_n": 67,
+            "ground_frames": 6,
+            "ground_excluded": 2,
+            "ground_coverage": 0.9710144927536232,
+            "ground_eligible": true,
+            "median_ground_delta": 0.20891248397827145,
+            "ground_positive_fraction": 0.4626865671641791,
+            "ground_negative_fraction": 0.05970149253731343,
+            "points_n": 58,
+            "points_frames": 6,
+            "points_excluded": 11,
+            "points_coverage": 0.8405797101449275,
+            "points_eligible": true,
+            "median_points": 52.0,
+            "median_offset_xy": [
+              -0.17281239318847774,
+              0.2166875762939462
+            ],
+            "median_offset_norm": 0.27715993390039945,
+            "offset_fraction": 0.5862068965517241,
+            "axis_n": 49,
+            "axis_frames": 6,
+            "axis_excluded": 20,
+            "axis_eligible": true,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 4.098939476332798,
+            "car_neighbor_n": 35,
+            "car_neighbor_excluded": 34,
+            "cyclist_opposite_fraction": 0.2571428571428571,
+            "heading_histogram": [
+              0.2318840579710145,
+              0.07246376811594203,
+              0.08695652173913043,
+              0.2028985507246377,
+              0.10144927536231885,
+              0.07246376811594203,
+              0.043478260869565216,
+              0.18840579710144928
+            ],
+            "e_counts": {
+              "E1": 9,
+              "E2": 35,
+              "E3": 5,
+              "E4": 0,
+              "E5": 0,
+              "E6": 4,
+              "E7": 34,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.13043478260869565,
+              "E2": 0.5072463768115942,
+              "E3": 0.07246376811594203,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.057971014492753624,
+              "E7": 0.4927536231884058,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.11802500000000027,
+              "margin": 0.25902499999999984,
+              "same_sign_ground_fraction": 0.4626865671641791
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                1.88785,
+                0.6978,
+                1.7488
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.0205858748324111,
+              "margin": 0.25657405906798836
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.08330413449869752,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Pedestrian": {
+          "statistics": {
+            "n": 9,
+            "frames": 4,
+            "eligible": false,
+            "median_base": -1.13995,
+            "base_deviation": 0.32004999999999995,
+            "median_lwh": [
+              0.8786,
+              0.8151,
+              1.7239
+            ],
+            "outside_fraction": 0.3333333333333333,
+            "ground_n": 9,
+            "ground_frames": 4,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": false,
+            "median_ground_delta": 0.12519989795684827,
+            "ground_positive_fraction": 0.3333333333333333,
+            "ground_negative_fraction": 0.2222222222222222,
+            "points_n": 3,
+            "points_frames": 3,
+            "points_excluded": 6,
+            "points_coverage": 0.3333333333333333,
+            "points_eligible": false,
+            "median_points": 10.0,
+            "median_offset_xy": [
+              -0.09237316436767529,
+              0.18394431457519467
+            ],
+            "median_offset_norm": 0.20583564404600999,
+            "offset_fraction": 0.6666666666666666,
+            "axis_n": 1,
+            "axis_frames": 1,
+            "axis_excluded": 8,
+            "axis_eligible": false,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 20.969616332298095,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 9,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.0,
+              0.2222222222222222,
+              0.0,
+              0.4444444444444444,
+              0.1111111111111111,
+              0.0,
+              0.1111111111111111,
+              0.1111111111111111
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 5,
+              "E3": 3,
+              "E4": 0,
+              "E5": 0,
+              "E6": 2,
+              "E7": 2,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.5555555555555556,
+              "E3": 0.3333333333333333,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.2222222222222222,
+              "E7": 0.2222222222222222,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.3333333333333333
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        }
+      },
+      "screening_only": true,
+      "peer_method": "leave-one-lot-out median of eligible lot summaries; equal lot weight; not ground truth",
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "limitations": [
+        "Occlusion, viewing angle and density bias point centroids/PCA.",
+        "Ground ring percentile may be biased by slope/objects.",
+        "E1/E6 are review candidates, not confirmed defects; PCA cannot resolve head/tail."
+      ]
+    },
+    "status": "no_warning_or_insufficient_evidence_see_classes"
+  },
+  {
+    "lot": "lo2",
+    "flag": true,
+    "type": "L-XY",
+    "evidence": {
+      "population": {
+        "raw_n": 145,
+        "analyzed_n": 114,
+        "range_excluded": 31,
+        "source_frames": 6
+      },
+      "classes": {
+        "Car": {
+          "statistics": {
+            "n": 61,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.75265,
+            "base_deviation": -0.01265000000000005,
+            "median_lwh": [
+              4.3863,
+              1.8267,
+              1.559
+            ],
+            "outside_fraction": 0.4918032786885246,
+            "ground_n": 55,
+            "ground_frames": 6,
+            "ground_excluded": 6,
+            "ground_coverage": 0.9016393442622951,
+            "ground_eligible": true,
+            "median_ground_delta": 0.07913370018005361,
+            "ground_positive_fraction": 0.03636363636363636,
+            "ground_negative_fraction": 0.09090909090909091,
+            "points_n": 53,
+            "points_frames": 6,
+            "points_excluded": 8,
+            "points_coverage": 0.8688524590163934,
+            "points_eligible": true,
+            "median_points": 94.0,
+            "median_offset_xy": [
+              -0.46083016700744617,
+              -0.07369013366699306
+            ],
+            "median_offset_norm": 0.466684774364849,
+            "offset_fraction": 1.0,
+            "axis_n": 34,
+            "axis_frames": 6,
+            "axis_excluded": 27,
+            "axis_eligible": true,
+            "axis_fraction": 0.08823529411764706,
+            "median_axis_error_deg": 7.947425033141187,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 61,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.2459016393442623,
+              0.0,
+              0.03278688524590164,
+              0.19672131147540983,
+              0.18032786885245902,
+              0.0,
+              0.0,
+              0.3442622950819672
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 7,
+              "E3": 30,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 53,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.11475409836065574,
+              "E3": 0.4918032786885246,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.8688524590163934,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.11309999999999998,
+              "margin": -0.10044999999999993,
+              "same_sign_ground_fraction": 0.09090909090909091
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                4.0191,
+                1.728,
+                1.49535
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "candidate",
+              "flag": true,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.14643068849830065,
+              "margin": 0.32025408586654835
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.21362846477638614,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Truck": {
+          "statistics": {
+            "n": 8,
+            "frames": 5,
+            "eligible": false,
+            "median_base": -1.6654749999999998,
+            "base_deviation": -0.015474999999999905,
+            "median_lwh": [
+              4.81115,
+              1.9291,
+              1.9567999999999999
+            ],
+            "outside_fraction": 0.0,
+            "ground_n": 6,
+            "ground_frames": 4,
+            "ground_excluded": 2,
+            "ground_coverage": 0.75,
+            "ground_eligible": false,
+            "median_ground_delta": -0.08030852108001718,
+            "ground_positive_fraction": 0.0,
+            "ground_negative_fraction": 0.16666666666666666,
+            "points_n": 8,
+            "points_frames": 5,
+            "points_excluded": 0,
+            "points_coverage": 1.0,
+            "points_eligible": false,
+            "median_points": 402.5,
+            "median_offset_xy": [
+              -0.004947160008549709,
+              0.23299911881685265
+            ],
+            "median_offset_norm": 0.2330516332523332,
+            "offset_fraction": 0.875,
+            "axis_n": 6,
+            "axis_frames": 4,
+            "axis_excluded": 2,
+            "axis_eligible": false,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 3.361780444083418,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 8,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.0,
+              0.0,
+              0.125,
+              0.375,
+              0.125,
+              0.0,
+              0.0,
+              0.375
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 1,
+              "E3": 0,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 7,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.125,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.875,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.16666666666666666
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Bus": {
+          "statistics": {
+            "n": 2,
+            "frames": 2,
+            "eligible": false,
+            "median_base": -1.3993000000000002,
+            "base_deviation": 0.33069999999999977,
+            "median_lwh": [
+              9.35635,
+              2.9343,
+              3.0391000000000004
+            ],
+            "outside_fraction": 0.5,
+            "ground_n": 2,
+            "ground_frames": 2,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": false,
+            "median_ground_delta": 0.1329791337966918,
+            "ground_positive_fraction": 0.0,
+            "ground_negative_fraction": 0.0,
+            "points_n": 2,
+            "points_frames": 2,
+            "points_excluded": 0,
+            "points_coverage": 1.0,
+            "points_eligible": false,
+            "median_points": 364.5,
+            "median_offset_xy": [
+              0.8987930625915537,
+              0.4399869338989255
+            ],
+            "median_offset_norm": 1.000708484706951,
+            "offset_fraction": 1.0,
+            "axis_n": 2,
+            "axis_frames": 2,
+            "axis_excluded": 0,
+            "axis_eligible": false,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 7.831963055996919,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 2,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.0,
+              0.0,
+              0.0,
+              0.5,
+              0.0,
+              0.0,
+              0.5,
+              0.0
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 0,
+              "E3": 1,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 2,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.5,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 1.0,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.0
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Cyclist": {
+          "statistics": {
+            "n": 30,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.4419749999999998,
+            "base_deviation": 0.11802500000000027,
+            "median_lwh": [
+              1.94675,
+              0.7827999999999999,
+              1.47595
+            ],
+            "outside_fraction": 0.4666666666666667,
+            "ground_n": 28,
+            "ground_frames": 6,
+            "ground_excluded": 2,
+            "ground_coverage": 0.9333333333333333,
+            "ground_eligible": true,
+            "median_ground_delta": 0.11612130718231206,
+            "ground_positive_fraction": 0.17857142857142858,
+            "ground_negative_fraction": 0.0,
+            "points_n": 25,
+            "points_frames": 6,
+            "points_excluded": 5,
+            "points_coverage": 0.8333333333333334,
+            "points_eligible": true,
+            "median_points": 47.5,
+            "median_offset_xy": [
+              -0.08463124999999927,
+              0.009058807373047983
+            ],
+            "median_offset_norm": 0.08511469008099815,
+            "offset_fraction": 0.24,
+            "axis_n": 22,
+            "axis_frames": 5,
+            "axis_excluded": 8,
+            "axis_eligible": true,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 5.664482695077444,
+            "car_neighbor_n": 3,
+            "car_neighbor_excluded": 27,
+            "cyclist_opposite_fraction": 0.0,
+            "heading_histogram": [
+              0.26666666666666666,
+              0.0,
+              0.0,
+              0.16666666666666666,
+              0.06666666666666667,
+              0.13333333333333333,
+              0.0,
+              0.36666666666666664
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 5,
+              "E3": 14,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 6,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.16666666666666666,
+              "E3": 0.4666666666666667,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.2,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.3770500000000001,
+              "margin": -0.25902499999999984,
+              "same_sign_ground_fraction": 0.17857142857142858
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                1.88785,
+                0.6954,
+                1.7532
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.0205858748324111,
+              "margin": 0.06452881524858704
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo3",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.3467085389219665,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Pedestrian": {
+          "statistics": {
+            "n": 13,
+            "frames": 5,
+            "eligible": false,
+            "median_base": -1.4068,
+            "base_deviation": 0.053199999999999914,
+            "median_lwh": [
+              0.7198,
+              0.7028,
+              1.6652
+            ],
+            "outside_fraction": 0.0,
+            "ground_n": 13,
+            "ground_frames": 5,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": false,
+            "median_ground_delta": 0.16861745872497558,
+            "ground_positive_fraction": 0.15384615384615385,
+            "ground_negative_fraction": 0.0,
+            "points_n": 8,
+            "points_frames": 5,
+            "points_excluded": 5,
+            "points_coverage": 0.6153846153846154,
+            "points_eligible": false,
+            "median_points": 22.0,
+            "median_offset_xy": [
+              -0.012255892944336821,
+              0.005162270355224763
+            ],
+            "median_offset_norm": 0.01329871975355062,
+            "offset_fraction": 0.0,
+            "axis_n": 0,
+            "axis_frames": 0,
+            "axis_excluded": 13,
+            "axis_eligible": false,
+            "axis_fraction": null,
+            "median_axis_error_deg": null,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 13,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.07692307692307693,
+              0.15384615384615385,
+              0.0,
+              0.5384615384615384,
+              0.0,
+              0.0,
+              0.07692307692307693,
+              0.15384615384615385
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 2,
+              "E3": 0,
+              "E4": 0,
+              "E5": 0,
+              "E6": 1,
+              "E7": 0,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.15384615384615385,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.07692307692307693,
+              "E7": 0.0,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.15384615384615385
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        }
+      },
+      "screening_only": true,
+      "peer_method": "leave-one-lot-out median of eligible lot summaries; equal lot weight; not ground truth",
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "limitations": [
+        "Occlusion, viewing angle and density bias point centroids/PCA.",
+        "Ground ring percentile may be biased by slope/objects.",
+        "E1/E6 are review candidates, not confirmed defects; PCA cannot resolve head/tail."
+      ]
+    },
+    "status": "candidate"
+  },
+  {
+    "lot": "lo3",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "population": {
+        "raw_n": 183,
+        "analyzed_n": 183,
+        "range_excluded": 0,
+        "source_frames": 6
+      },
+      "classes": {
+        "Car": {
+          "statistics": {
+            "n": 138,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.71925,
+            "base_deviation": 0.020750000000000046,
+            "median_lwh": [
+              4.0191,
+              1.7367,
+              1.49535
+            ],
+            "outside_fraction": 0.391304347826087,
+            "ground_n": 130,
+            "ground_frames": 6,
+            "ground_excluded": 8,
+            "ground_coverage": 0.9420289855072463,
+            "ground_eligible": true,
+            "median_ground_delta": 0.04915732269287121,
+            "ground_positive_fraction": 0.12307692307692308,
+            "ground_negative_fraction": 0.1076923076923077,
+            "points_n": 116,
+            "points_frames": 6,
+            "points_excluded": 22,
+            "points_coverage": 0.8405797101449275,
+            "points_eligible": true,
+            "median_points": 84.5,
+            "median_offset_xy": [
+              -0.06449291915893607,
+              -0.022043519299477364
+            ],
+            "median_offset_norm": 0.06815609558027436,
+            "offset_fraction": 0.9396551724137931,
+            "axis_n": 90,
+            "axis_frames": 6,
+            "axis_excluded": 48,
+            "axis_eligible": true,
+            "axis_fraction": 0.14444444444444443,
+            "median_axis_error_deg": 8.638430494768548,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 138,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.21014492753623187,
+              0.043478260869565216,
+              0.08695652173913043,
+              0.12318840579710146,
+              0.13043478260869565,
+              0.07246376811594203,
+              0.07971014492753623,
+              0.2536231884057971
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 30,
+              "E3": 54,
+              "E4": 0,
+              "E5": 0,
+              "E6": 4,
+              "E7": 109,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.21739130434782608,
+              "E3": 0.391304347826087,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.028985507246376812,
+              "E7": 0.7898550724637681,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.11309999999999998,
+              "margin": -0.09234999999999993,
+              "same_sign_ground_fraction": 0.12307692307692308
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                4.0383,
+                1.728,
+                1.4955500000000002
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.1670587907423435,
+              "margin": -0.09890269516206915
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.10088147587980922,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Cyclist": {
+          "statistics": {
+            "n": 38,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.54595,
+            "base_deviation": 0.014050000000000118,
+            "median_lwh": [
+              1.88785,
+              0.7099500000000001,
+              1.7414999999999998
+            ],
+            "outside_fraction": 0.02631578947368421,
+            "ground_n": 37,
+            "ground_frames": 6,
+            "ground_excluded": 1,
+            "ground_coverage": 0.9736842105263158,
+            "ground_eligible": true,
+            "median_ground_delta": 0.064513627243042,
+            "ground_positive_fraction": 0.2972972972972973,
+            "ground_negative_fraction": 0.10810810810810811,
+            "points_n": 37,
+            "points_frames": 6,
+            "points_excluded": 1,
+            "points_coverage": 0.9736842105263158,
+            "points_eligible": true,
+            "median_points": 72.0,
+            "median_offset_xy": [
+              0.0014669006347673985,
+              0.011554605102539028
+            ],
+            "median_offset_norm": 0.011647347189291729,
+            "offset_fraction": 0.02702702702702703,
+            "axis_n": 36,
+            "axis_frames": 6,
+            "axis_excluded": 2,
+            "axis_eligible": true,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 4.552770310250345,
+            "car_neighbor_n": 17,
+            "car_neighbor_excluded": 21,
+            "cyclist_opposite_fraction": 0.4117647058823529,
+            "heading_histogram": [
+              0.18421052631578946,
+              0.07894736842105263,
+              0.05263157894736842,
+              0.10526315789473684,
+              0.18421052631578946,
+              0.15789473684210525,
+              0.15789473684210525,
+              0.07894736842105263
+            ],
+            "e_counts": {
+              "E1": 7,
+              "E2": 15,
+              "E3": 1,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 1,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.18421052631578946,
+              "E2": 0.39473684210526316,
+              "E3": 0.02631578947368421,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.02631578947368421,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.3770500000000001,
+              "margin": -0.363,
+              "same_sign_ground_fraction": 0.2972972972972973
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                1.8896,
+                0.6954,
+                1.7532
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.04072384909460898,
+              "margin": -0.02907650190531725
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo4",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.2634219143092902,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Pedestrian": {
+          "statistics": {
+            "n": 7,
+            "frames": 4,
+            "eligible": false,
+            "median_base": -1.7304,
+            "base_deviation": -0.2704,
+            "median_lwh": [
+              0.879,
+              0.7803,
+              1.7832
+            ],
+            "outside_fraction": 0.2857142857142857,
+            "ground_n": 7,
+            "ground_frames": 4,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": false,
+            "median_ground_delta": 0.004827409362793134,
+            "ground_positive_fraction": 0.0,
+            "ground_negative_fraction": 0.2857142857142857,
+            "points_n": 4,
+            "points_frames": 4,
+            "points_excluded": 3,
+            "points_coverage": 0.5714285714285714,
+            "points_eligible": false,
+            "median_points": 21.0,
+            "median_offset_xy": [
+              0.007577278900146478,
+              -0.02667255401611257
+            ],
+            "median_offset_norm": 0.027727969512264108,
+            "offset_fraction": 0.0,
+            "axis_n": 1,
+            "axis_frames": 1,
+            "axis_excluded": 6,
+            "axis_eligible": false,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 25.238285488837434,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 7,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.14285714285714285,
+              0.0,
+              0.14285714285714285,
+              0.14285714285714285,
+              0.14285714285714285,
+              0.14285714285714285,
+              0.0,
+              0.2857142857142857
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 2,
+              "E3": 2,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 0,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.2857142857142857,
+              "E3": 0.2857142857142857,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.2857142857142857
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        }
+      },
+      "screening_only": true,
+      "peer_method": "leave-one-lot-out median of eligible lot summaries; equal lot weight; not ground truth",
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "limitations": [
+        "Occlusion, viewing angle and density bias point centroids/PCA.",
+        "Ground ring percentile may be biased by slope/objects.",
+        "E1/E6 are review candidates, not confirmed defects; PCA cannot resolve head/tail."
+      ]
+    },
+    "status": "no_warning_or_insufficient_evidence_see_classes"
+  },
+  {
+    "lot": "lo4",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "population": {
+        "raw_n": 170,
+        "analyzed_n": 170,
+        "range_excluded": 0,
+        "source_frames": 6
+      },
+      "classes": {
+        "Car": {
+          "statistics": {
+            "n": 135,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.6988499999999997,
+            "base_deviation": 0.04115000000000024,
+            "median_lwh": [
+              3.5398,
+              1.4863,
+              1.2741
+            ],
+            "outside_fraction": 1.0,
+            "ground_n": 128,
+            "ground_frames": 6,
+            "ground_excluded": 7,
+            "ground_coverage": 0.9481481481481482,
+            "ground_eligible": true,
+            "median_ground_delta": 0.09124023065567022,
+            "ground_positive_fraction": 0.203125,
+            "ground_negative_fraction": 0.078125,
+            "points_n": 107,
+            "points_frames": 6,
+            "points_excluded": 28,
+            "points_coverage": 0.7925925925925926,
+            "points_eligible": true,
+            "median_points": 46.0,
+            "median_offset_xy": [
+              -0.12367744445800799,
+              -0.07839538421630898
+            ],
+            "median_offset_norm": 0.14643068849830065,
+            "offset_fraction": 0.9158878504672897,
+            "axis_n": 79,
+            "axis_frames": 6,
+            "axis_excluded": 56,
+            "axis_eligible": true,
+            "axis_fraction": 0.10126582278481013,
+            "median_axis_error_deg": 7.84349306133027,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 135,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.23703703703703705,
+              0.08888888888888889,
+              0.06666666666666667,
+              0.18518518518518517,
+              0.15555555555555556,
+              0.0962962962962963,
+              0.037037037037037035,
+              0.13333333333333333
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 36,
+              "E3": 135,
+              "E4": 0,
+              "E5": 0,
+              "E6": 9,
+              "E7": 98,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.26666666666666666,
+              "E3": 1.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.06666666666666667,
+              "E7": 0.725925925925926,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.11309999999999998,
+              "margin": -0.07194999999999974,
+              "same_sign_ground_fraction": 0.203125
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                4.0383,
+                1.7367,
+                1.4955500000000002
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.1670587907423435,
+              "margin": -0.02062810224404285
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.1539542214566519,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Cyclist": {
+          "statistics": {
+            "n": 30,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.1388500000000001,
+            "base_deviation": 0.4211499999999999,
+            "median_lwh": [
+              1.9013,
+              0.6845,
+              1.7688000000000001
+            ],
+            "outside_fraction": 0.03333333333333333,
+            "ground_n": 30,
+            "ground_frames": 6,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": true,
+            "median_ground_delta": 0.212536392402649,
+            "ground_positive_fraction": 0.43333333333333335,
+            "ground_negative_fraction": 0.03333333333333333,
+            "points_n": 29,
+            "points_frames": 6,
+            "points_excluded": 1,
+            "points_coverage": 0.9666666666666667,
+            "points_eligible": true,
+            "median_points": 75.0,
+            "median_offset_xy": [
+              -0.004983866882324328,
+              0.04041773071289079
+            ],
+            "median_offset_norm": 0.04072384909460898,
+            "offset_fraction": 0.10344827586206896,
+            "axis_n": 27,
+            "axis_frames": 6,
+            "axis_excluded": 3,
+            "axis_eligible": true,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 4.310679786751013,
+            "car_neighbor_n": 15,
+            "car_neighbor_excluded": 15,
+            "cyclist_opposite_fraction": 0.2,
+            "heading_histogram": [
+              0.2,
+              0.2,
+              0.13333333333333333,
+              0.13333333333333333,
+              0.13333333333333333,
+              0.06666666666666667,
+              0.0,
+              0.13333333333333333
+            ],
+            "e_counts": {
+              "E1": 3,
+              "E2": 14,
+              "E3": 1,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 3,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.1,
+              "E2": 0.4666666666666667,
+              "E3": 0.03333333333333333,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.1,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.11802500000000027,
+              "margin": 0.30312499999999964,
+              "same_sign_ground_fraction": 0.43333333333333335
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                1.88785,
+                0.6978,
+                1.7488
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.0205858748324111,
+              "margin": 0.02013797426219788
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo5",
+                "lo6"
+              ],
+              "heading_total_variation": 0.20287243426357346,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Pedestrian": {
+          "statistics": {
+            "n": 5,
+            "frames": 4,
+            "eligible": false,
+            "median_base": -1.5667,
+            "base_deviation": -0.10670000000000002,
+            "median_lwh": [
+              0.8408,
+              0.7574,
+              1.7433
+            ],
+            "outside_fraction": 0.4,
+            "ground_n": 5,
+            "ground_frames": 4,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": false,
+            "median_ground_delta": 0.01925168590545656,
+            "ground_positive_fraction": 0.2,
+            "ground_negative_fraction": 0.2,
+            "points_n": 2,
+            "points_frames": 1,
+            "points_excluded": 3,
+            "points_coverage": 0.4,
+            "points_eligible": false,
+            "median_points": 17.0,
+            "median_offset_xy": [
+              -0.1074721405982969,
+              -0.1027293579101567
+            ],
+            "median_offset_norm": 0.148672734492284,
+            "offset_fraction": 0.0,
+            "axis_n": 1,
+            "axis_frames": 1,
+            "axis_excluded": 4,
+            "axis_eligible": false,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 17.134360844182357,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 5,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.0,
+              0.4,
+              0.0,
+              0.4,
+              0.0,
+              0.2,
+              0.0,
+              0.0
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 2,
+              "E3": 2,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 0,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.4,
+              "E3": 0.4,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.2
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        }
+      },
+      "screening_only": true,
+      "peer_method": "leave-one-lot-out median of eligible lot summaries; equal lot weight; not ground truth",
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "limitations": [
+        "Occlusion, viewing angle and density bias point centroids/PCA.",
+        "Ground ring percentile may be biased by slope/objects.",
+        "E1/E6 are review candidates, not confirmed defects; PCA cannot resolve head/tail."
+      ]
+    },
+    "status": "no_warning_or_insufficient_evidence_see_classes"
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "population": {
+        "raw_n": 182,
+        "analyzed_n": 182,
+        "range_excluded": 0,
+        "source_frames": 6
+      },
+      "classes": {
+        "Car": {
+          "statistics": {
+            "n": 123,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.6196,
+            "base_deviation": 0.12040000000000006,
+            "median_lwh": [
+              4.1162,
+              1.741,
+              1.5037
+            ],
+            "outside_fraction": 0.3089430894308943,
+            "ground_n": 114,
+            "ground_frames": 6,
+            "ground_excluded": 9,
+            "ground_coverage": 0.926829268292683,
+            "ground_eligible": true,
+            "median_ground_delta": 0.1432956600189208,
+            "ground_positive_fraction": 0.21052631578947367,
+            "ground_negative_fraction": 0.10526315789473684,
+            "points_n": 99,
+            "points_frames": 6,
+            "points_excluded": 24,
+            "points_coverage": 0.8048780487804879,
+            "points_eligible": true,
+            "median_points": 87.0,
+            "median_offset_xy": [
+              -0.012821279907226923,
+              0.004404059600830124
+            ],
+            "median_offset_norm": 0.013556583619301907,
+            "offset_fraction": 0.9393939393939394,
+            "axis_n": 75,
+            "axis_frames": 6,
+            "axis_excluded": 48,
+            "axis_eligible": true,
+            "axis_fraction": 0.06666666666666667,
+            "median_axis_error_deg": 7.628714270047209,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 123,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.21138211382113822,
+              0.04878048780487805,
+              0.06504065040650407,
+              0.13821138211382114,
+              0.12195121951219512,
+              0.04878048780487805,
+              0.08130081300813008,
+              0.2845528455284553
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 36,
+              "E3": 38,
+              "E4": 0,
+              "E5": 0,
+              "E6": 10,
+              "E7": 93,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.2926829268292683,
+              "E3": 0.3089430894308943,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.08130081300813008,
+              "E7": 0.7560975609756098,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.04115000000000024,
+              "margin": 0.07924999999999982,
+              "same_sign_ground_fraction": 0.21052631578947367
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                4.0191,
+                1.728,
+                1.49535
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.1670587907423435,
+              "margin": -0.1535022071230416
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "heading_total_variation": 0.09849624024904136,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Cyclist": {
+          "statistics": {
+            "n": 49,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.5827499999999999,
+            "base_deviation": -0.022749999999999826,
+            "median_lwh": [
+              1.886,
+              0.6978,
+              1.7609
+            ],
+            "outside_fraction": 0.061224489795918366,
+            "ground_n": 49,
+            "ground_frames": 6,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": true,
+            "median_ground_delta": 0.026459508895873896,
+            "ground_positive_fraction": 0.1836734693877551,
+            "ground_negative_fraction": 0.1836734693877551,
+            "points_n": 47,
+            "points_frames": 6,
+            "points_excluded": 2,
+            "points_coverage": 0.9591836734693877,
+            "points_eligible": true,
+            "median_points": 65.0,
+            "median_offset_xy": [
+              0.0016840896606442612,
+              0.020516873168945793
+            ],
+            "median_offset_norm": 0.0205858748324111,
+            "offset_fraction": 0.06382978723404255,
+            "axis_n": 47,
+            "axis_frames": 6,
+            "axis_excluded": 2,
+            "axis_eligible": true,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 4.536856965298761,
+            "car_neighbor_n": 23,
+            "car_neighbor_excluded": 26,
+            "cyclist_opposite_fraction": 0.13043478260869565,
+            "heading_histogram": [
+              0.32653061224489793,
+              0.02040816326530612,
+              0.04081632653061224,
+              0.2653061224489796,
+              0.14285714285714285,
+              0.02040816326530612,
+              0.04081632653061224,
+              0.14285714285714285
+            ],
+            "e_counts": {
+              "E1": 3,
+              "E2": 18,
+              "E3": 3,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 3,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.061224489795918366,
+              "E2": 0.3673469387755102,
+              "E3": 0.061224489795918366,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.061224489795918366,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "peer_abs_base_deviation": 0.3770500000000001,
+              "margin": -0.3543000000000003,
+              "same_sign_ground_fraction": 0.1836734693877551
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "peer_median_lwh": [
+                1.8896,
+                0.6954,
+                1.7488
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "peer_offset_norm": 0.04072384909460898,
+              "margin": -0.02013797426219788
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo6"
+              ],
+              "heading_total_variation": 0.1903327400696114,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Pedestrian": {
+          "statistics": {
+            "n": 10,
+            "frames": 5,
+            "eligible": false,
+            "median_base": -1.33325,
+            "base_deviation": 0.12674999999999992,
+            "median_lwh": [
+              0.98245,
+              0.7165,
+              1.758
+            ],
+            "outside_fraction": 0.8,
+            "ground_n": 10,
+            "ground_frames": 5,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": false,
+            "median_ground_delta": 0.49401978864669793,
+            "ground_positive_fraction": 0.6,
+            "ground_negative_fraction": 0.1,
+            "points_n": 7,
+            "points_frames": 4,
+            "points_excluded": 3,
+            "points_coverage": 0.7,
+            "points_eligible": false,
+            "median_points": 31.5,
+            "median_offset_xy": [
+              -0.024680203247070764,
+              -0.0005186660766600681
+            ],
+            "median_offset_norm": 0.02468565265120208,
+            "offset_fraction": 0.0,
+            "axis_n": 2,
+            "axis_frames": 1,
+            "axis_excluded": 8,
+            "axis_eligible": false,
+            "axis_fraction": 0.5,
+            "median_axis_error_deg": 27.599928765670516,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 10,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.2,
+              0.1,
+              0.2,
+              0.1,
+              0.0,
+              0.1,
+              0.0,
+              0.3
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 7,
+              "E3": 8,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 0,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.7,
+              "E3": 0.8,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.6
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        }
+      },
+      "screening_only": true,
+      "peer_method": "leave-one-lot-out median of eligible lot summaries; equal lot weight; not ground truth",
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "limitations": [
+        "Occlusion, viewing angle and density bias point centroids/PCA.",
+        "Ground ring percentile may be biased by slope/objects.",
+        "E1/E6 are review candidates, not confirmed defects; PCA cannot resolve head/tail."
+      ]
+    },
+    "status": "no_warning_or_insufficient_evidence_see_classes"
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "population": {
+        "raw_n": 192,
+        "analyzed_n": 192,
+        "range_excluded": 0,
+        "source_frames": 6
+      },
+      "classes": {
+        "Car": {
+          "statistics": {
+            "n": 128,
+            "frames": 6,
+            "eligible": true,
+            "median_base": -1.2297,
+            "base_deviation": 0.5103,
+            "median_lwh": [
+              3.99245,
+              1.7213,
+              1.4955500000000002
+            ],
+            "outside_fraction": 0.46875,
+            "ground_n": 117,
+            "ground_frames": 6,
+            "ground_excluded": 11,
+            "ground_coverage": 0.9140625,
+            "ground_eligible": true,
+            "median_ground_delta": 0.5178470535278321,
+            "ground_positive_fraction": 0.7692307692307693,
+            "ground_negative_fraction": 0.008547008547008548,
+            "points_n": 108,
+            "points_frames": 6,
+            "points_excluded": 20,
+            "points_coverage": 0.84375,
+            "points_eligible": true,
+            "median_points": 68.0,
+            "median_offset_xy": [
+              -0.26494681415557797,
+              -0.09259017181396478
+            ],
+            "median_offset_norm": 0.28065949876626284,
+            "offset_fraction": 0.9074074074074074,
+            "axis_n": 81,
+            "axis_frames": 6,
+            "axis_excluded": 47,
+            "axis_eligible": true,
+            "axis_fraction": 0.14814814814814814,
+            "median_axis_error_deg": 10.244407504375308,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 128,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.265625,
+              0.0390625,
+              0.0859375,
+              0.109375,
+              0.140625,
+              0.0703125,
+              0.0390625,
+              0.25
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 91,
+              "E3": 60,
+              "E4": 0,
+              "E5": 0,
+              "E6": 8,
+              "E7": 98,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.7109375,
+              "E3": 0.46875,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0625,
+              "E7": 0.765625,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "candidate",
+              "flag": true,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "peer_abs_base_deviation": 0.04115000000000024,
+              "margin": 0.46914999999999973,
+              "same_sign_ground_fraction": 0.7692307692307693
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "peer_median_lwh": [
+                4.0383,
+                1.7367,
+                1.49535
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "peer_offset_norm": 0.14643068849830065,
+              "margin": 0.13422881026796218
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "heading_total_variation": 0.10626032713366047,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Cyclist": {
+          "statistics": {
+            "n": 59,
+            "frames": 5,
+            "eligible": true,
+            "median_base": -0.88985,
+            "base_deviation": 0.67015,
+            "median_lwh": [
+              1.8653,
+              0.6647,
+              1.7488
+            ],
+            "outside_fraction": 0.03389830508474576,
+            "ground_n": 56,
+            "ground_frames": 5,
+            "ground_excluded": 3,
+            "ground_coverage": 0.9491525423728814,
+            "ground_eligible": true,
+            "median_ground_delta": 0.5546686242103577,
+            "ground_positive_fraction": 0.7142857142857143,
+            "ground_negative_fraction": 0.0,
+            "points_n": 54,
+            "points_frames": 5,
+            "points_excluded": 5,
+            "points_coverage": 0.9152542372881356,
+            "points_eligible": true,
+            "median_points": 66.0,
+            "median_offset_xy": [
+              -0.0015823588371277064,
+              0.015349205017090028
+            ],
+            "median_offset_norm": 0.01543055261959525,
+            "offset_fraction": 0.05555555555555555,
+            "axis_n": 47,
+            "axis_frames": 5,
+            "axis_excluded": 12,
+            "axis_eligible": true,
+            "axis_fraction": 0.0,
+            "median_axis_error_deg": 4.8533427220268655,
+            "car_neighbor_n": 27,
+            "car_neighbor_excluded": 32,
+            "cyclist_opposite_fraction": 0.37037037037037035,
+            "heading_histogram": [
+              0.1864406779661017,
+              0.0847457627118644,
+              0.13559322033898305,
+              0.288135593220339,
+              0.15254237288135594,
+              0.0,
+              0.03389830508474576,
+              0.11864406779661017
+            ],
+            "e_counts": {
+              "E1": 10,
+              "E2": 40,
+              "E3": 2,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 3,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.1694915254237288,
+              "E2": 0.6779661016949152,
+              "E3": 0.03389830508474576,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.05084745762711865,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "candidate",
+              "flag": true,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "peer_abs_base_deviation": 0.11802500000000027,
+              "margin": 0.5521249999999998,
+              "same_sign_ground_fraction": 0.7142857142857143
+            },
+            "L-SIZE": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "peer_median_lwh": [
+                1.8896,
+                0.6978,
+                1.7532
+              ],
+              "dimensions_triggered": [
+                false,
+                false,
+                false
+              ]
+            },
+            "L-XY": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "peer_offset_norm": 0.04072384909460898,
+              "margin": -0.02529329647501373
+            },
+            "L-YAW": {
+              "status": "no_warning",
+              "flag": false,
+              "reasons": [],
+              "peer_lots": [
+                "lo1",
+                "lo2",
+                "lo3",
+                "lo4",
+                "lo5"
+              ],
+              "heading_total_variation": 0.1954736359984296,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        },
+        "Pedestrian": {
+          "statistics": {
+            "n": 5,
+            "frames": 4,
+            "eligible": false,
+            "median_base": -0.8521,
+            "base_deviation": 0.6079,
+            "median_lwh": [
+              0.9532,
+              0.7722,
+              1.7075
+            ],
+            "outside_fraction": 0.6,
+            "ground_n": 5,
+            "ground_frames": 4,
+            "ground_excluded": 0,
+            "ground_coverage": 1.0,
+            "ground_eligible": false,
+            "median_ground_delta": 0.8731547676086426,
+            "ground_positive_fraction": 0.8,
+            "ground_negative_fraction": 0.0,
+            "points_n": 3,
+            "points_frames": 2,
+            "points_excluded": 2,
+            "points_coverage": 0.6,
+            "points_eligible": false,
+            "median_points": 26.0,
+            "median_offset_xy": [
+              -0.1177365142822282,
+              0.03753706970214843
+            ],
+            "median_offset_norm": 0.12357555744221134,
+            "offset_fraction": 0.0,
+            "axis_n": 0,
+            "axis_frames": 0,
+            "axis_excluded": 5,
+            "axis_eligible": false,
+            "axis_fraction": null,
+            "median_axis_error_deg": null,
+            "car_neighbor_n": 0,
+            "car_neighbor_excluded": 5,
+            "cyclist_opposite_fraction": null,
+            "heading_histogram": [
+              0.2,
+              0.2,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.6
+            ],
+            "e_counts": {
+              "E1": 0,
+              "E2": 4,
+              "E3": 3,
+              "E4": 0,
+              "E5": 0,
+              "E6": 0,
+              "E7": 0,
+              "E8": 0
+            },
+            "e_rates": {
+              "E1": 0.0,
+              "E2": 0.8,
+              "E3": 0.6,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0
+            }
+          },
+          "rules": {
+            "L-Z": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_ground",
+                "missing_ground_peers"
+              ],
+              "peer_lots": [],
+              "peer_abs_base_deviation": null,
+              "margin": null,
+              "same_sign_ground_fraction": 0.8
+            },
+            "L-SIZE": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "missing_class_peers"
+              ],
+              "peer_lots": [],
+              "peer_median_lwh": null,
+              "dimensions_triggered": []
+            },
+            "L-XY": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_points",
+                "missing_point_peers"
+              ],
+              "peer_lots": [],
+              "peer_offset_norm": null,
+              "margin": null
+            },
+            "L-YAW": {
+              "status": "insufficient_evidence",
+              "flag": false,
+              "reasons": [
+                "need_20_boxes_3_frames",
+                "insufficient_reliable_axes"
+              ],
+              "peer_lots": [],
+              "heading_total_variation": null,
+              "distribution_trigger": "descriptive_only_no_preregistered_cutoff",
+              "confirmed": false,
+              "requires_camera": true
+            }
+          },
+          "shared_model_review": false
+        }
+      },
+      "screening_only": true,
+      "peer_method": "leave-one-lot-out median of eligible lot summaries; equal lot weight; not ground truth",
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "limitations": [
+        "Occlusion, viewing angle and density bias point centroids/PCA.",
+        "Ground ring percentile may be biased by slope/objects.",
+        "E1/E6 are review candidates, not confirmed defects; PCA cannot resolve head/tail."
+      ]
+    },
+    "status": "candidate"
+  }
+]
