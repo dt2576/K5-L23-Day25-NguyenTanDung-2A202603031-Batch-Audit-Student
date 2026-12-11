@@ -1,0 +1,9 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo4,s02f06,p28,Cyclist,2,P4,Y,E6,nang,box,Y,"P4: box ma, không xác định được vật/mặt đường (~38 m); script: đáy cao hơn nền 0,88 m, 35 điểm. Đã xóa (pp_id 268)"
+lo4,s02f27,p7,Car,2,P4,Y,E7,chinh,box,Y,"P4: box trượt khỏi xe; kéo tay trong CVAT job 48, dịch 0,38 m (pp_id 739)"
+lo4,s04f07,p8,Car,2,P4,Y,E6,nang,box,Y,"P4: box ma, lơ lửng; script: đáy cao hơn nền 1,73 m. Đã xóa (pp_id 633)"
+lo4,s05f09,p20,Car,2,P4,Y,E7,chinh,box,N,"P4: box lệch khỏi xe giống s02f27:p7; CHƯA sửa (pp_id 889), chuyển vòng 3/QC"
+lo4,s02f06,p27,Car,2,P4,Y,,,box,N,"Ngoài mẫu: P4 chạm nhầm trong CVAT job 48 (pp_id 777); không đưa vào lo4_fixed.json, giữ như pre-label"
+lo4,s02f06,p5,Car,2,P4,Y,,,box,N,"Ngoài mẫu: P4 chạm nhầm trong CVAT job 48 (pp_id 976); không đưa vào lo4_fixed.json, giữ như pre-label"
+lo4,s02f06,p23,Car,2,P4,Y,,,box,N,"Ngoài mẫu: P4 chạm nhầm trong CVAT job 48 (pp_id 988); không đưa vào lo4_fixed.json, giữ như pre-label"
+lo4,s05f09,p10,Car,2,P4,Y,,,box,N,"Ngoài mẫu: P4 chạm nhầm trong CVAT job 48 (pp_id 775); không đưa vào lo4_fixed.json, giữ như pre-label"
