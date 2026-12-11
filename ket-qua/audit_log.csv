@@ -15,3 +15,9 @@ lo4,s02f06,p27,Car,2,P4,Y,,,box,N,"Ngoai mau: P4 cham nham trong CVAT job 48 (pp
 lo4,s02f06,p5,Car,2,P4,Y,,,box,N,"Ngoai mau: P4 cham nham trong CVAT job 48 (pp_id 976); khong dua vao lo4_fixed.json, giu nhu pre-label"
 lo4,s02f06,p23,Car,2,P4,Y,,,box,N,"Ngoai mau: P4 cham nham trong CVAT job 48 (pp_id 988); khong dua vao lo4_fixed.json, giu nhu pre-label"
 lo4,s05f09,p10,Car,2,P4,Y,,,box,N,"Ngoai mau: P4 cham nham trong CVAT job 48 (pp_id 775); khong dua vao lo4_fixed.json, giu nhu pre-label"
+lo6,s02f34,p24,Car,2,P1,Y,,,box,N,pp_id=348; ServerID=5805; P1 chua xac dinh E4 hay E6; chua sua
+lo6,s05f41,p3,Cyclist,2,P1,Y,E6,,box,N,pp_id=476; ServerID=5873; P1 xac nhan E6 box thua; chua sua
+lo6,s01f43,p35,Cyclist,2,P1,Y,E6,,box,N,pp_id=34; ServerID=5740; P1 xac nhan E6 box thua; chua sua
+lo6,s02f34,p26,Car,2,P1,Y,E6,,box,N,pp_id=868; ServerID=5807; P1 xac nhan E6 box thua; chua sua
+lo5,s01f18,p28,Car,3,P1,Y,,,box,N,pp_id=375; ServerID=5551; P1 xac nhan OK; chua sua
+lo5,s05f19,p14,Cyclist,3,P1,Y,E6,,box,N,pp_id=472; ServerID=5685; P1 xac nhan E6 box thua; chua sua
