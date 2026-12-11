@@ -1,0 +1,6 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+
+lo3,box,Car,delete_box,pp_id=920,E6: khong co xe that,1,box prelabel ton tai,box da xoa trong CVAT,pp_id=920
+lo3,box,Cyclist,delete_box,pp_id=548,E6: box phu len cay va khong thay Cyclist tren anh,1,box prelabel ton tai,box da xoa trong CVAT,pp_id=548
+lo3,box,Car,delete_box,pp_id=51,E6: khong co xe that,1,box prelabel ton tai,box da xoa trong CVAT,pp_id=51
+lo3,box,Cyclist,yaw,aligned_to_vehicle_heading,E1: huong box ban dau nguoc tren 90 do,1,huong box nguoc,huong box da chinh va luu,pp_id=212
