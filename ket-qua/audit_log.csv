@@ -1,4 +1,14 @@
 lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo5,s01f18,p27,Car,2,P5,Y,E6,chinh,box,N,pp_id=380 score=0.17 box ma khong co xe that (co script E2/E3 la he qua box ma)
+lo5,s02f33,p22,Cyclist,2,P5,Y,E6,chinh,box,N,pp_id=717 score=0.27 z=+0.44m box ma bay tren khong (co script E2)
+lo5,s04f13,p17,Car,2,P5,Y,E7,chinh,box,N,pp_id=440 tam lech so voi cum diem LiDAR (kem lech goc/day don le)
+lo5,s05f19,p20,Car,2,P5,Y,E6,chinh,box,N,pp_id=467 box ma khong khop vat the that (co script E2/E7)
+
+lo3,s03f14,p18,Car,2,P3,Y,E6,chinh,box,Y,pp_id=920; khong thay xe o cac goc camera hoac point cloud; da xoa box ma
+lo3,s03f45,p5,Cyclist,2,P3,Y,E6,chinh,box,Y,pp_id=548; box lo lung va phu len cay; khong thay Cyclist tren anh; da xoa box ma
+lo3,s05f12,p12,Car,2,P3,Y,E6,chinh,box,Y,pp_id=51; khong thay xe that o cac goc camera hoac point cloud; da xoa box ma
+lo3,s05f24,p30,Cyclist,2,P3,Y,E1,chinh,box,Y,pp_id=212; Cyclist that; huong box nguoc theo camera; tam day va kich thuoc phu hop; da chinh huong va luu
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
 lo4,s02f06,p28,Cyclist,2,P4,Y,E6,nang,box,Y,"P4: box ma, không xác định được vật/mặt đường (~38 m); script: đáy cao hơn nền 0,88 m, 35 điểm. Đã xóa (pp_id 268)"
 lo4,s02f27,p7,Car,2,P4,Y,E7,chinh,box,Y,"P4: box trượt khỏi xe; kéo tay trong CVAT job 48, dịch 0,38 m (pp_id 739)"
 lo4,s04f07,p8,Car,2,P4,Y,E6,nang,box,Y,"P4: box ma, lơ lửng; script: đáy cao hơn nền 1,73 m. Đã xóa (pp_id 633)"
