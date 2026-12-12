@@ -97,3 +97,31 @@ Ghi lúc 11/12/2026 21:39 +0700, sau khi đọc kết quả T3 để trả lời
 **Xác minh sau sửa:** giữ bản gốc, ghi tham số và phạm vi vào fix_log, chạy lại chỉ số; người vòng 3 xem ít nhất **2 box khác** với mẫu dùng sửa. Hoàn tác nếu chỉ số xấu đi hoặc phát sinh lỗi mới. Mỗi lần mở, kể cả mở lại, phải được P3 ghi và tính trong ngân sách 40. Đối chiếu số thực tế với P3 trước khi mở; chưa có lượt mở lo4 nào được P2 thực hiện trong phiên này.
 
 **Phạm vi trách nhiệm:** P2 giải thích tiêu chí audit; P1 gửi box_id mẫu lo4 theo điều phối, P3 tạo audit_log và xác nhận ngân sách; P4 soi/sửa lo4, P5 xác minh lo4 theo bảng vòng. Bổ sung này không ghi nhận người nào đã soi, sửa hoặc QC xong.
+
+## 9. Đề xuất điều phối dự phòng lo4 · P2 phối hợp P3
+
+Ghi lúc **12/12/2026 09:45 +0700** theo bàn giao P4 → P5: lo4 đã mở 8 lượt vòng 2 (4 mẫu chính + 4 lần ngoài mẫu được P4 khai báo), cần thêm 2 mẫu mới vòng 3. Giữ nguyên bảng ngân sách gốc ở mục 4 và ngưỡng H1–H4. Đây là đề xuất phân bổ lại hạn mức sau khi phát sinh, không ghi lùi giờ và không coi 4 lượt ngoài mẫu trước đó là đã được duyệt trước khi mở.
+
+**Phương án P2 đề xuất:** chuyển 2 lượt dự phòng của lo1 và 2 lượt của lo2 sang lo4. Các lô lo1/lo2 vẫn đủ 4 lượt vòng 2 + 2 lượt vòng 3. Sau chuyển không còn dự phòng chung.
+
+| Lô | Vòng 2 dự kiến/đã khai báo | Vòng 3 | Dự phòng chưa phân bổ | Tổng hạn mức đề xuất |
+|---|---:|---:|---:|---:|
+| lo1 | 4 | 2 | 0 | 6 |
+| lo2 | 4 | 2 | 0 | 6 |
+| lo3 | 4 | 2 | 0 | 6 |
+| lo4 | 8 | 2 | 0 | 10 |
+| lo5 | 4 | 2 | 0 | 6 |
+| lo6 | 4 | 2 | 0 | 6 |
+| **Cộng** | **28** | **12** | **0** | **40** |
+
+### Đối chiếu trước lượt tiếp theo
+
+Nhật ký chính thức `audit_log.csv` tại main `9509a04` có 22 dòng opened=Y: lo3=4, lo4=8, lo5=6, lo6=4; chưa có dòng P2. Báo cáo cá nhân P2 đã ghi nhận 10 mẫu/lượt tối thiểu (lo1=4, lo2=4, lo6=2). Cộng phần P2 chưa ghép vào log, hiện biết **32 lượt**: lo1=4, lo2=4, lo3=4, lo4=8, lo5=6, lo6=6. Không tự xóa dòng lặp: một box mở lại vẫn là một lượt; các nguồn được đối chiếu để tránh cộng hai lần cùng hồ sơ bàn giao.
+
+Theo số hiện biết, còn 2 lượt mỗi lo1/lo2/lo3/lo4, tổng 8 lượt; lo5/lo6 không còn lượt audit trong phương án này. Đây là phép đối chiếu hồ sơ, **chưa phải xác nhận tổng thực tế cuối của P3**. P2 chưa cung cấp đầy đủ giờ mở/mức lỗi; P3 ghép phần P2 và kiểm cả lượt mở lại/chưa báo trước khi cho phép lượt tiếp theo.
+
+**Điều kiện áp dụng:** P3 xác nhận 4 lượt dự phòng chưa được dùng/chuyển cho nơi khác và tổng thực tế cộng 8 lượt còn cần không vượt 40; P1 tiếp nhận điều phối. Nếu phát hiện lượt chưa ghi khiến vượt 40, báo điều phối để giảm lượt chưa mở, không xóa/đổi opened của lượt đã xảy ra. Hùng chỉ mở đúng 2 mẫu lo4 đã đóng băng sau khi P3 xác nhận ngân sách; không mở lại 8 pp_id P4 đã khai báo (268, 739, 633, 889, 777, 976, 988, 775).
+
+### Phạm vi của Quang và rủi ro bàn giao
+
+P2 xử lý tiêu chí/ngân sách, không tự chọn thay mẫu hay soi lo4 vòng 3 của P5; không chỉnh audit_log/fix_log chung của P3. P5 kiểm đúng lo4_fixed.json, đủ 168 box, và đúng task fixed trên máy P4 theo bàn giao; task/job ID là cục bộ từng máy, không áp sang máy khác. Rủi ro xóa nhầm pp_id=268 được P4 báo cần chuyển P4/P3 xử lý ở QC; không tự mở lại ngoài hai mẫu vòng 3. QC T6 là lượt kiểm riêng, không dùng để sửa số audit đã phát sinh.
