@@ -6,10 +6,11 @@ Nhóm 01 · P3. Báo cáo này ghi lại phần việc đã có bằng chứng t
 
 - T4 vòng 2, lo3: mở bốn mẫu đã đóng băng, ghi vào `ket-qua/audit_log.csv`; ba box E6 không có đối tượng thật đã được xóa, một box Cyclist E1 được chỉnh yaw do hướng ngược với xe. Bản `lo3_fixed.json` được đối chiếu với pre-label: 183 box ban đầu, còn 180; chỉ ba box bị xóa và yaw của pp_id 212 thay đổi.
 - T4 vòng 3, lo3: Hương xác minh hai mẫu trên task 50, khớp `lo3_fixed.json` có 180 box. pp_id 459 là box ma E6 mức chinh; pp_id 223 chưa đủ bằng chứng xác nhận E6 do chỉ có 17 điểm LiDAR ở khoảng 30,5 m. Hương đề xuất Hold vì lo3 vẫn còn box ma; ghi nhận đây là khuyến nghị, chưa phải quyết định cuối của nhóm.
+- T4 vòng 3, lo4: Hùng xác minh đúng `lo4_fixed.json` 168 box trên hai mẫu đã đóng băng: pp_id 8 là xe thật nhưng box co nhỏ (E3 mức chinh); pp_id 677 là box ma (E6 mức chinh). Tôi đã ghép hai dòng P5 và cập nhật ba ghi chú `rechecked` trong `fix_log.csv`; không thay đổi JSON. Hùng chuyển E3 cho P4 kiểm tra trong QC T6 và lưu ý rủi ro pp_id 268 bị xóa nhầm cần xem ở QC.
 - T4 vòng 3, lo1/lo2: đã mở các mẫu đã chốt. Ở lo1, pp_id 805 chưa đủ bằng chứng xác nhận lỗi nên giữ nguyên; pp_id 931 được đổi từ Car thành Bus và chỉnh box trong CVAT. Ở lo2, CVAT-8237 được chỉnh tâm Y và chiều rộng, sau đó tôi kiểm tra lại và xác nhận box bao hết vật thể, đáy sát mặt đường; CVAT-8170 đạt và không sửa. Kết quả đã ghi trong `audit_log.csv`, các thay đổi trong `fix_log.csv`, và JSON sau sửa cho lo1/lo2.
 - T5: hoàn thành `ket-qua/model_defect_report.md` và ba defect ticket `TK-1` đến `TK-3`; báo cáo được cập nhật theo bằng chứng T4 mới nhất.
 - Nhật ký sửa: đã điền yaw trước/sau cho pp_id 212 trong `ket-qua/fix_log.csv`.
-- Tổng hợp nhật ký: đã thêm các lượt lo4 P4 hiện có trên origin vào CSV; các lượt bổ sung chưa có dữ liệu nguồn thì chưa tự suy đoán.
+- Tổng hợp nhật ký: đã ghép 2 lượt P5 vòng 3 lo4 vào `audit_log.csv` và ghi kết quả P5 kiểm vào ba dòng lo4 của `fix_log.csv`; giữ nguyên `lo4_fixed.json` 168 box. Báo cáo Quang cho biết P2 có 10 lượt mở chưa có dòng chi tiết trong CSV; cần xin dữ liệu để đối chiếu và chốt ngân sách, tạm dừng mở thêm box.
 
 ## Phiếu cá nhân
 
