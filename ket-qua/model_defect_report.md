@@ -2,7 +2,7 @@
 
 ## 1. Tóm tắt
 
-T3 sàng lọc 1.060 box trong bán kính 50 m, trên 36 frame của sáu lô. flags.csv có 1.510 dòng cờ E trên 909 box khác nhau; đây là ứng viên để xem, không phải 1.510 lỗi đã xác nhận. Tại thời điểm rà soát hiện tại, audit_log.csv ghi 26/40 lượt mở: 12 lượt gắn E6, 3 E7, 1 E1 và 1 E4; đây là kết quả của mẫu đã mở, không phải ước lượng tỷ lệ lỗi toàn batch. Ở lo3, nhóm đã xóa ba box E6 và chỉnh hướng một Cyclist E1; batch check sau sửa còn 1.507 dòng cờ trên 906 box và lo3 vẫn L-NONE. P3 đã hoàn tất các mẫu vòng 3 lo1/lo2; không có cơ sở sửa hàng loạt cho các lô từ các bằng chứng hiện tại.
+T3 sàng lọc 1.060 box trong bán kính 50 m, trên 36 frame của sáu lô. flags.csv có 1.510 dòng cờ E trên 909 box khác nhau; đây là ứng viên để xem, không phải 1.510 lỗi đã xác nhận. Tại thời điểm rà soát hiện tại, audit_log.csv ghi 28/40 lượt mở: 13 lượt gắn E6, 3 E7, 1 E1 và 1 E4; đây là kết quả của mẫu đã mở, không phải ước lượng tỷ lệ lỗi toàn batch. Ở lo3, nhóm đã xóa ba box E6 và chỉnh hướng một Cyclist E1; batch check sau sửa còn 1.507 dòng cờ trên 906 box và lo3 vẫn L-NONE. P3 đã hoàn tất các mẫu vòng 3 lo1/lo2; không có cơ sở sửa hàng loạt cho các lô từ các bằng chứng hiện tại.
 
 ## 2. Cờ box theo batch × class × khoảng cách
 
@@ -37,7 +37,7 @@ Tổng số dòng cờ theo mã: E1=32, E2=400, E3=422, E6=50, E7=606. Tổng d�
 
 | Kiểu | Bằng chứng audit | Nhận định có giới hạn |
 |---|---|---|
-| E6 · box ma | P3 ghi ba mẫu lo3: s03f14/p18 (pp_id=920), s03f45/p5 (pp_id=548), s05f12/p12 (pp_id=51); P5 ghi ba mẫu lo5: s01f18/p27 (pp_id=380), s02f33/p22 (pp_id=717), s05f19/p20 (pp_id=467). | Có các false positive trong mẫu audit ở hai lô. Ghi chú lo3 s03f45 mô tả box phủ lên cây, không thấy Cyclist trên ảnh và đáy lơ lửng; ghi chú chưa nêu riêng kết quả point cloud/đủ mọi góc camera. Không suy ra tỷ lệ lỗi toàn lô. |
+| E6 · box ma | P3 ghi ba mẫu lo3: s03f14/p18 (pp_id=920), s03f45/p5 (pp_id=548), s05f12/p12 (pp_id=51); P5 ghi ba mẫu lo5: s01f18/p27 (pp_id=380), s02f33/p22 (pp_id=717), s05f19/p20 (pp_id=467); P4 xác minh vòng 3 lo3 s03f45/p36 (pp_id=459) là E6 mức chinh, box nằm trên bụi cây và không có Cyclist. Mẫu lo3 s05f12/p12 (pp_id=223) chưa xác nhận E6: vật thể không rõ ở khoảng 30,5 m và 17 điểm LiDAR được P4 nhận định vẫn có thể bình thường. | Có các false positive trong mẫu audit ở hai lô. Ghi chú lo3 s03f45 mô tả box phủ lên cây, không thấy Cyclist trên ảnh và đáy lơ lửng; ghi chú chưa nêu riêng kết quả point cloud/đủ mọi góc camera. Không suy ra tỷ lệ lỗi toàn lô. |
 | E1 · hướng ngược | audit_log.csv: lo3 s05f24/p30, Cyclist pp_id=212; camera cho thấy hướng box ngược, trong khi tâm, đáy và kích thước phù hợp. Đã sửa yaw. Box này được lấy ngẫu nhiên và không có mã cờ trong flags.csv. | Một trường hợp hướng ngược được xác nhận; chưa đủ điều kiện kết luận lỗi L-YAW cả lô. PCA xác định trục không phân biệt được đầu và đuôi. |
 | E7 · tâm lệch | audit_log.csv: lo5 s04f13/p17, Car pp_id=440; P5 ghi tâm lệch cụm LiDAR, kèm lệch góc/đáy đơn lẻ. Box có cờ ứng viên E7. | Một trường hợp được người review ghi nhận; chưa có căn cứ dịch toàn lô. Cần xem xét ảnh hưởng của điểm LiDAR thiếu, che khuất và hình dạng cụm điểm. |
 | E4 · sai class | audit_log.csv: lo1 s05f39/p32, pp_id=931; P3 nhận diện vật thể là Bus trong khi pre-label là Car. Box đã được sửa class và hình học trong CVAT; bản xuất có L=12.5146, W=2.9714, H=2.8898 m. | Mẫu xác nhận nhãn Car không đúng với vật thể. Chiều cao bản sửa còn thấp hơn giới hạn Bus 3.0 m trong B4.3 khoảng 0.11 m; cần giữ lưu ý này khi nghiệm thu kích thước. Một mẫu không chứng minh lỗi có hệ thống ở lo1. |
@@ -50,7 +50,7 @@ Báo cáo Day 24 ghi một E2 mà checks.py phát hiện được (s05f45/p8, pp
 
 ## 5. Chưa xem / bước tiếp
 
-- Phần lớn box có cờ trong sáu lô chưa được mở trực quan; ngân sách hiện ghi 26/40 lượt.
+- Phần lớn box có cờ trong sáu lô chưa được mở trực quan; ngân sách hiện ghi 28/40 lượt.
 - Các cờ E1 Cyclist ngoài mẫu đã mở chưa được kiểm camera riêng. Cờ E1 là ứng viên, không xác nhận xe đi sai hướng.
 - E5 và E8 chưa được đo; cần QC độc lập để tìm box thiếu và lỗi occlusion.
-- P3 hoàn tất các mẫu vòng 3 đã chốt cho lo1/lo2: lo1 s03f49 chưa đủ bằng chứng và không sửa; lo1 s05f39 đổi Car thành Bus (còn lưu ý chiều cao); lo2 s04f12 đã chỉnh và P3 kiểm tra xác nhận box bao đủ vật thể; lo2 s01f44 đạt. Chờ Hương xác minh lo3 sau sửa. L-NONE chỉ có nghĩa không có rule lô nào vượt đủ điều kiện; không chứng minh lô sạch.
+- P3 hoàn tất các mẫu vòng 3 đã chốt cho lo1/lo2: lo1 s03f49 chưa đủ bằng chứng và không sửa; lo1 s05f39 đổi Car thành Bus (còn lưu ý chiều cao); lo2 s04f12 đã chỉnh và P3 kiểm tra xác nhận box bao đủ vật thể; lo2 s01f44 đạt. Hương đã xác minh hai mẫu lo3 vòng 3 trên task 50 khớp lo3_fixed.json (180 box): một E6 mức chinh ở pp_id=459 và một trường hợp pp_id=223 chưa xác nhận. Hương đề xuất Hold vì còn box ma; đây là khuyến nghị QC, quyết định cuối của nhóm còn chờ tổng hợp. L-NONE chỉ có nghĩa không có rule lô nào vượt đủ điều kiện; không chứng minh lô sạch.
