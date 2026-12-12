@@ -1,24 +1,24 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p29,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s01f59,p29,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s03f21,p11,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s03f21,p16,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s03f49,p29,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s03f49,p34,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s04f15,p4,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s04f15,p16,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s04f15,p24,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s05f39,p34,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo1,s05f39,p41,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,,,,
-lo2,s01f05,p9,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s01f05,p19,Pedestrian,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s01f44,p34,Cyclist,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s02f22,p19,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s03f33,p5,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s03f33,p9,Pedestrian,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s05f28,p4,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s05f28,p28,Cyclist,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
-lo2,s05f28,p33,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,,,,
+lo1,s01f29,p29,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E3,nhe,"P2 kiểm QC: sai kích thước, mức nhẹ; không chỉnh sửa."
+lo1,s01f59,p29,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E7,nhe,"P2 kiểm QC: box lệch tâm so với ô tô thật, mức nhẹ; không chỉnh sửa."
+lo1,s03f21,p11,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E6,nhe,"P2 kiểm QC: không có ô tô thật tương ứng, mức nhẹ; không xóa box."
+lo1,s03f21,p16,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E7,nhe,"P2 kiểm QC: box lệch tâm so với ô tô thật, mức nhẹ; không chỉnh sửa."
+lo1,s03f49,p29,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo1,s03f49,p34,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo1,s04f15,p4,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E6,nhe,"P2 kiểm QC: không có ô tô thật tương ứng, mức nhẹ; không xóa box."
+lo1,s04f15,p16,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E6,nhe,"P2 kiểm QC: không có ô tô thật tương ứng, mức nhẹ; không xóa box."
+lo1,s04f15,p24,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E7,nhe,"P2 kiểm QC: box lệch tâm so với ô tô thật, mức nhẹ; không chỉnh sửa."
+lo1,s05f39,p34,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E7,nhe,"P2 kiểm QC: box lệch tâm so với ô tô thật, mức nhẹ; không chỉnh sửa."
+lo1,s05f39,p41,Car,fb6481bb144d52c670ac5daea2e1998825f421174766d7cb100aa78812cd9f6f,P2,E7,nhe,"P2 kiểm QC: box lệch tâm so với ô tô thật, mức nhẹ; không chỉnh sửa."
+lo2,s01f05,p9,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s01f05,p19,Pedestrian,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s01f44,p34,Cyclist,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s02f22,p19,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s03f33,p5,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s03f33,p9,Pedestrian,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s05f28,p4,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s05f28,p28,Cyclist,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
+lo2,s05f28,p33,Car,8672118fddc6b91c3c9b239ea7e37912d72a6a7fd1233cfbb986ba0fee60d848,P2,OK,,"P2 kiểm QC: box khớp vật thật, không chỉnh sửa."
 lo3,s01f33,p2,Cyclist,4c96aeab7ceb9b29823c6cae95d524778c44c1dda407c617d8081aff467d80c0,,,,
 lo3,s01f33,p30,Car,4c96aeab7ceb9b29823c6cae95d524778c44c1dda407c617d8081aff467d80c0,,,,
 lo3,s03f14,p16,Car,4c96aeab7ceb9b29823c6cae95d524778c44c1dda407c617d8081aff467d80c0,,,,
