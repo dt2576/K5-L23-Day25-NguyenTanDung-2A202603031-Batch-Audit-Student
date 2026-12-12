@@ -1,0 +1,80 @@
+{
+  "group": "01",
+  "lots": {
+    "lo1": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {
+        "box_corrections": 4
+      },
+      "evidence": "QC 11 box, 0 nang, 0 chinh; batch_report_sau_sua.json L-NONE. P3 audit ghi sua Car->Bus va mot so box E6/E7 trong ban fixed.",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 6,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "Car",
+      "fix": {
+        "box_corrections": 4
+      },
+      "evidence": "QC 9 box, 0 nang, 0 chinh; nhung batch_report_sau_sua.json van L-XY tren Car du mau, nen QC nho khong du phu nhan canh bao ca lo.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo2_fixed.json"
+    },
+    "lo3": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {
+        "box_corrections": 4
+      },
+      "evidence": "QC 13 box, E6 nang 4/13; vong 3 xac nhan them pp_id 459 la box ma. E6 lap lai tren nhieu frame du batch report L-NONE.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {
+        "box_corrections": 3,
+        "restore_box": "pp_id=268"
+      },
+      "evidence": "QC 8 box, E4 nang 4/8; P5 vong 3 xac nhan E3 tren xe that tai pp_id 8; 100% Car sau sua van ngoai Bang 4.3. Box 268 da duoc khoi phuc vi E6 chua duoc xac nhan bang camera.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 10,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "QC 8 box, E6 chinh 4/8 va E7 chinh 1/8; loi E6 lap lai tren mau QC, vuot nguong 30% cua qc_sample.py summary.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car,Cyclist",
+      "fix": {},
+      "evidence": "QC 11 box, E2/E4/E6 nang 2/11 va E2/E6 chinh 8/11; batch_report_sau_sua.json van L-Z tren Car/Cyclist. Nhom giu pre-label goc, khong ap dung snapshot sua thu.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": ""
+    }
+  }
+}
