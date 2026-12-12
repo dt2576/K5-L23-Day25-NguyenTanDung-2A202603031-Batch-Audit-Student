@@ -22,3 +22,4 @@ lo6,s02f34,p26,Car,2,P1,Y,E6,,box,N,pp_id=868; ServerID=5807; P1 xac nhan E6 box
 lo5,s01f18,p28,Car,3,P1,Y,,,box,N,pp_id=375; ServerID=5551; P1 xac nhan OK; chua sua
 lo5,s05f19,p14,Cyclist,3,P1,Y,E6,,box,N,pp_id=472; ServerID=5685; P1 xac nhan E6 box thua; chua sua
 lo1,s03f49,p8,Car,3,P3,Y,,,box,N,"pp_id=805; khong thay xe khop voi box tren cac camera; point cloud co vai dai diem cong thua; chua du bang chung xac nhan vat the, kich thuoc hoac yaw; chua sua"
+lo1,s05f39,p32,Car,3,P3,Y,E4,,box,N,"pp_id=931; camera cho thay vat the la Bus, prelabel dang la Car; kich thuoc box 4.9044x1.8746x1.8656 m nam ngoai dai Bus B4.3 (L10-18.5, W2.5-3.1, H3.0-3.5) nen co them bang chung E3; tam/day/yaw duoc bao la lech nhung chua do nguong; chua sua"
