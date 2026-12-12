@@ -2,8 +2,8 @@
 
 - Họ tên: Ngô Thị Minh Quang.
 - MSSV: 2A202603146. Nhóm N01, lớp K5-L23.
-- Cập nhật: 12/12/2026 09:29 +0700.
-- Phạm vi kết quả đã hoàn thành: T2, T4 vòng 1 lo3, thao tác/xuất bản vòng 2 lo1–lo2 do P2 chốt và quan sát độc lập 2 mẫu lo6 vòng 3. QC và đối chiếu đáp án chưa thực hiện; báo cáo này không xác nhận hoàn thành toàn bộ lab.
+- Cập nhật: 12/12/2026 12:05 +0700.
+- Phạm vi kết quả đã hoàn thành: T2, T4 vòng 1 lo3, thao tác/xuất bản vòng 2 lo1–lo2 do P2 chốt và quan sát độc lập 2 mẫu lo6 vòng 3. Phần QC lo1–lo2 của P2 đã hoàn thành; đối chiếu đáp án và phán quyết chung chưa hoàn tất; báo cáo này không xác nhận hoàn thành toàn bộ lab.
 
 ## Phần việc đã hoàn thành
 
@@ -44,9 +44,9 @@ Tổng cờ từng mã: E1=7, E2=47, E3=57, E6=4, E7=110; các mã có thể tr�
 | T4 vòng 3 · lo6 | Đã kiểm 2 mẫu: pp_id=738 E3, pp_id=980 E6; chưa xác nhận L-Z | P3 nhận 2 lượt vòng 3; P1/P4 quyết định giữ nguồn gốc hoặc yêu cầu bản chỉnh lẻ trước QC |
 | Cờ script không được người kiểm xác nhận | Truck lo2 s05f28:p2: P2 xác nhận OK, giữ nguyên dù có ứng viên E7 | P3/QC kiểm độc lập theo mẫu đã chốt |
 | Thao tác giữ/chỉnh cần phân biệt | Car lo2 s01f44:p7: ban đầu P2 báo khớp; bản xuất dịch 0,22388 m, P2 sau đó chốt giữ thay đổi | Không ghi bản cuối là hoàn toàn giữ nguyên; P3 kiểm lại |
-| QC/T7 | Chưa thực hiện | Theo mẫu P4 giao; đối chiếu đáp án sau khóa |
+| QC lo1–lo2 / T7 | Đã đánh giá đủ 20 mẫu QC: 11 OK, 9 lỗi nhẹ; chưa đối chiếu T7 | P4 tổng hợp qc.csv với các thành viên khác và chốt quyết định |
 
-P2 đã kiểm 10 box mẫu theo xác nhận trực tiếp trong chat: 8 mẫu vòng 2 (4 lo1 + 4 lo2) và 2 mẫu lo6 vòng 3. Đây là số mẫu/lượt tối thiểu được ghi nhận, không bao gồm các lần mở lại nếu có. Chưa cung cấp giờ mở hay mức độ lỗi; P3 đối chiếu nhật ký để tránh trùng và ghi đúng tổng thực tế. P2 đã chốt giữ mọi thay đổi trong hai snapshot sau khi được thông báo các khác biệt. Đã có quan sát vòng 3 lo6; chưa có QC/T7 và chưa quyết định Release/Hold/Rework cuối.
+P2 đã kiểm 10 box mẫu theo xác nhận trực tiếp trong chat: 8 mẫu vòng 2 (4 lo1 + 4 lo2) và 2 mẫu lo6 vòng 3. Đây là số mẫu/lượt tối thiểu được ghi nhận, không bao gồm các lần mở lại nếu có. Chưa cung cấp giờ mở hay mức độ lỗi; P3 đối chiếu nhật ký để tránh trùng và ghi đúng tổng thực tế. P2 đã chốt giữ mọi thay đổi trong hai snapshot sau khi được thông báo các khác biệt. Đã có quan sát vòng 3 lo6 và đủ 20 đánh giá QC lo1–lo2 của P2; chưa đối chiếu T7 hoặc quyết định Release/Hold/Rework cuối của nhóm.
 
 ## Exit ticket
 
@@ -117,3 +117,19 @@ Thông số pp_id=738 trước → sau: L **1,93190 → 1,13153 m**, W **0,77820
 **Kết luận độc lập của P2:** hai mẫu cho thấy lỗi kích thước đơn lẻ và box ma; chưa cung cấp đủ bằng chứng trực quan để xác nhận lỗi độ cao hàng loạt L-Z. Không suy hai mẫu này chứng minh toàn lo6 không có L-Z; chưa có căn cứ từ lượt kiểm này để đổi đề xuất Hold của P1 thành Release. Quyết định cuối do P4 tổng hợp với QC, không ghi thay phán quyết nhóm.
 
 **Bàn giao P3/P1/P4:** P3 ghi hai lượt `pass=3`, `reviewer=P2`, `opened=Y`, seed `01:lo6`, lần lượt E3 và E6; mức độ và giờ mở chưa được P2 cung cấp nên chưa tự điền. Không ghép trùng nếu đã ghi. Các thao tác local đã Save nhưng chưa thành bản `lo6_fixed.json` chính thức của nhóm: repo vẫn giữ nguồn gốc lo6 theo bàn giao P1; snapshot CSV/JSON và bản kiểm chứng chỉ lưu local/. P1/P4 cần thống nhất trước QC có tiếp nhận chỉnh lẻ này hay tiếp tục dùng bản gốc; nếu tiếp nhận phải công bố đúng phiên bản rồi rút QC theo hash mới. Không dùng ảnh chụp/point cloud trong bài nộp.
+
+## QC chính thức · P2 · lo1 và lo2
+
+Dùng đúng danh sách 60 mẫu từ main commit `326d910`, P2 nhận 20 mẫu (lo1=11, lo2=9). Các lot/frame/box_id/class/lot_sha256 giữ nguyên; chỉ điền reviewer, code, level, note ở 20 dòng lo1–lo2. QC trên task riêng đã nạp bản fixed đóng băng, chỉ đánh giá, không chỉnh sửa hoặc xóa annotation; không lấy lại kết luận T4 làm kết quả QC.
+
+Kết quả do P2 quan sát và xác nhận trực tiếp trong chat:
+
+| Lô | Số mẫu | OK | E3 kích thước | E6 không có xe thật | E7 lệch tâm | Mức của lỗi |
+|---|---:|---:|---:|---:|---:|---|
+| lo1 | 11 | 2 | 1 | 3 | 5 | Cả 9 lỗi là nhe theo xác nhận P2 |
+| lo2 | 9 | 9 | 0 | 0 | 0 | OK để trống level |
+| **Tổng P2** | **20** | **11** | **1** | **3** | **5** | **9 nhe; 0 chinh; 0 nang** |
+
+Lo1 theo thứ tự qc.csv: E3 ở s01f29:p29; E7 ở s01f59:p29, s03f21:p16, s04f15:p24, s05f39:p34, s05f39:p41; E6 ở s03f21:p11, s04f15:p4, s04f15:p16; OK ở s03f49:p29 và s03f49:p34. P2 đã xác nhận mọi ghi chú “lệch” là lệch tâm, không phải lệch hướng, và tất cả chín lỗi đều mức nhẹ. Mức lỗi không được AI tự gán. Lo2 cả 9 mẫu đều được P2 xác nhận OK.
+
+Đã đối chiếu 20/20 dòng P2 hợp lệ theo qc_contract và hash bản cuối. Không đổi 40 dòng thuộc lô khác, không tự rút mẫu mới hay thay lot_sha256. QC này là lượt riêng, không cộng vào 40 lượt T4. Chưa kết luận QC của cả nhóm đủ 60; P4 nhận kết quả P2, ghép phần những người khác, chạy summary và hoàn thiện decision.md/diagnosis.json.
