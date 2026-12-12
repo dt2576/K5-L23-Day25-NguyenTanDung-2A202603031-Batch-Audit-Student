@@ -33,7 +33,7 @@ def check_after_lock(repo, final_ref, *, staged=False):
     if changed:
         raise ValueError("tệp đã khóa bị đổi: " + ", ".join(changed))
 
-MEMBER_REPORT = re.compile(r"report/team/([0-9]+)_[^\s/]+\.md")
+MEMBER_REPORT = re.compile(r"report/team/(?:2A)?([0-9]{9})_[^\s/]+\.md", re.IGNORECASE)
 
 
 def team_members(repo):
