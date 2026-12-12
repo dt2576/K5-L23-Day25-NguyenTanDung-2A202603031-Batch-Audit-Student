@@ -2,8 +2,8 @@
 
 - Họ tên: Ngô Thị Minh Quang.
 - MSSV: 2A202603146. Nhóm N01, lớp K5-L23.
-- Cập nhật: 12/12/2026 00:43 +0700.
-- Phạm vi kết quả đã hoàn thành: T2, T4 vòng 1 lo3 và thao tác/ xuất bản vòng 2 lo1–lo2 do P2 chốt. Xác minh vòng 3, QC và đối chiếu đáp án chưa thực hiện; báo cáo này không xác nhận hoàn thành toàn bộ lab.
+- Cập nhật: 12/12/2026 09:29 +0700.
+- Phạm vi kết quả đã hoàn thành: T2, T4 vòng 1 lo3, thao tác/xuất bản vòng 2 lo1–lo2 do P2 chốt và quan sát độc lập 2 mẫu lo6 vòng 3. QC và đối chiếu đáp án chưa thực hiện; báo cáo này không xác nhận hoàn thành toàn bộ lab.
 
 ## Phần việc đã hoàn thành
 
@@ -41,12 +41,12 @@ Tổng cờ từng mã: E1=7, E2=47, E3=57, E6=4, E7=110; các mã có thể tr�
 | T2 | Hoàn thành kế hoạch và checkpoint plan | Theo dõi tiêu chí, giữ ngưỡng đã chốt |
 | T4 vòng 1 · lo3 | Hoàn tất đọc số liệu; chưa có cảnh báo cả lô đủ điều kiện | P3 nhận để soi vòng 2 theo mẫu đã chốt |
 | T4 vòng 2 · lo1, lo2 | Đã kiểm 8 mẫu, chốt và xuất hai bản fixed | P3 nhận bản cuối và 4 mẫu vòng 3 ở mục bàn giao dưới |
-| T4 vòng 3 · lo6 | P1 không batch fix; 2 mẫu mới đã đóng băng, chưa có kết quả P2 | Kiểm pre-label gốc: s01f43:p36 pp_id=738 và s03f57:p31 pp_id=980; seed 01:lo6 |
+| T4 vòng 3 · lo6 | Đã kiểm 2 mẫu: pp_id=738 E3, pp_id=980 E6; chưa xác nhận L-Z | P3 nhận 2 lượt vòng 3; P1/P4 quyết định giữ nguồn gốc hoặc yêu cầu bản chỉnh lẻ trước QC |
 | Cờ script không được người kiểm xác nhận | Truck lo2 s05f28:p2: P2 xác nhận OK, giữ nguyên dù có ứng viên E7 | P3/QC kiểm độc lập theo mẫu đã chốt |
 | Thao tác giữ/chỉnh cần phân biệt | Car lo2 s01f44:p7: ban đầu P2 báo khớp; bản xuất dịch 0,22388 m, P2 sau đó chốt giữ thay đổi | Không ghi bản cuối là hoàn toàn giữ nguyên; P3 kiểm lại |
 | QC/T7 | Chưa thực hiện | Theo mẫu P4 giao; đối chiếu đáp án sau khóa |
 
-P2 đã kiểm 8 box mẫu vòng 2 (4 lo1 + 4 lo2) theo lời xác nhận trực tiếp trong chat; số lượt này không bao gồm các lần mở lại nếu có. Chưa cung cấp giờ mở hay mức độ lỗi; P3 đối chiếu nhật ký để tránh trùng và ghi đúng tổng thực tế. P2 đã chốt giữ mọi thay đổi trong hai snapshot sau khi được thông báo các khác biệt. Chưa có kết quả vòng 3/QC/T7 và chưa quyết định Release/Hold/Rework cuối.
+P2 đã kiểm 10 box mẫu theo xác nhận trực tiếp trong chat: 8 mẫu vòng 2 (4 lo1 + 4 lo2) và 2 mẫu lo6 vòng 3. Đây là số mẫu/lượt tối thiểu được ghi nhận, không bao gồm các lần mở lại nếu có. Chưa cung cấp giờ mở hay mức độ lỗi; P3 đối chiếu nhật ký để tránh trùng và ghi đúng tổng thực tế. P2 đã chốt giữ mọi thay đổi trong hai snapshot sau khi được thông báo các khác biệt. Đã có quan sát vòng 3 lo6; chưa có QC/T7 và chưa quyết định Release/Hold/Rework cuối.
 
 ## Exit ticket
 
@@ -100,3 +100,20 @@ Phiên bản nhãn phải khớp SHA256 trước khi P3 kiểm:
 - `lo2_fixed.json`: `9dec43cf903c9f4f83de5b6ba4870fc2152489e9900de148471b1723dfeb5b3a`.
 
 `p<n>` là vị trí trong JSON của phiên bản ghi ở cột tương ứng, không phải số hiển thị sidebar CVAT. lo1 tìm bằng pp_id; lo2 có pp_id tổng hợp dạng CVAT-<server ID> do nhãn gốc không có pp_id, cần đối chiếu frame/class/LWH/tâm trên task đã nhập đúng bản fixed. Nếu chưa xác định được đúng box thì chưa mở, không đoán từ số sidebar. Trại nhận đủ hai bản fixed và bảng mẫu này rồi mới thực hiện vòng 3.
+
+## Kết quả xác minh lo6 vòng 3 · P2
+
+P1 bàn giao lo6 chưa batch fix, nguồn xác minh là `data/lo6/prelabel.json` gốc, 192 box/6 frame. P2 rút 2 mẫu mới trước mở CVAT bằng seed **`01:lo6`**, loại bốn mẫu P1 đã soi (`s02f34:p24`, `s05f41:p3`, `s01f43:p35`, `s02f34:p26`), chỉ lấy trong bán kính ngang 50 m. Sắp (frame,box_id), dùng random.Random(seed).choice; mẫu thứ hai ưu tiên frame khác. Nguồn gốc SHA256: `d6fad5f9c3fda093d0ee7e3ba692d807bfbf608ee360e1dae2778aa16a0d8fb9`.
+
+| Frame/box gốc | Class / pp_id | Quan sát P2 cung cấp | Thao tác trên task local |
+|---|---|---|---|
+| s01f43:p36 | Cyclist / 738 | Kích thước chưa ôm đúng vật, E3; chưa cung cấp đo đáy-mặt đường để xác nhận E2/L-Z | P2 đã chỉnh kích thước; bản xuất xác nhận thay đổi L/H và tâm do thao tác chỉnh |
+| s03f57:p31 | Car / 980 | Không có xe thật tương ứng, E6 | P2 đã xóa; bản xuất mới xác nhận box không còn |
+
+Đối chiếu snapshot do P2 xuất từ CVAT task/job 55: **191 box, đủ 6 frame**; chỉ xóa pp_id=980, chỉ một box thay hình học là pp_id=738, không thêm box hoặc sửa các box khác. Snapshot đầu chưa phản ánh thay đổi; P2 đã Save và xuất lại. Bản dùng đối chiếu là snapshot mới `lo6-round3-20261212-092812`, SHA256 JSON `1843a72ace65a0924d95b17b925c3c7fdc50c095c2dcd7b17f481f094afe61c3`.
+
+Thông số pp_id=738 trước → sau: L **1,93190 → 1,13153 m**, W **0,77820 → 0,77820 m**, H **1,74080 → 1,24057 m**; tâm (x,y,z) từ **(-19,98250; -9,54650; -0,08660)** thành **(-19,83253; -9,54117; -0,33671) m**, yaw giữ 0,0355 rad. Đây là số thay đổi nhãn được kiểm từ file, không phải số đo chứng minh L-Z hoặc độ đúng sau sửa. L/H sau chỉnh nằm ngoài khoảng tham chiếu Cyclist; cần P1/P4 kiểm vật thật và quyết định phiên bản trước QC, không tự khẳng định bản chỉnh tốt hơn.
+
+**Kết luận độc lập của P2:** hai mẫu cho thấy lỗi kích thước đơn lẻ và box ma; chưa cung cấp đủ bằng chứng trực quan để xác nhận lỗi độ cao hàng loạt L-Z. Không suy hai mẫu này chứng minh toàn lo6 không có L-Z; chưa có căn cứ từ lượt kiểm này để đổi đề xuất Hold của P1 thành Release. Quyết định cuối do P4 tổng hợp với QC, không ghi thay phán quyết nhóm.
+
+**Bàn giao P3/P1/P4:** P3 ghi hai lượt `pass=3`, `reviewer=P2`, `opened=Y`, seed `01:lo6`, lần lượt E3 và E6; mức độ và giờ mở chưa được P2 cung cấp nên chưa tự điền. Không ghép trùng nếu đã ghi. Các thao tác local đã Save nhưng chưa thành bản `lo6_fixed.json` chính thức của nhóm: repo vẫn giữ nguồn gốc lo6 theo bàn giao P1; snapshot CSV/JSON và bản kiểm chứng chỉ lưu local/. P1/P4 cần thống nhất trước QC có tiếp nhận chỉnh lẻ này hay tiếp tục dùng bản gốc; nếu tiếp nhận phải công bố đúng phiên bản rồi rút QC theo hash mới. Không dùng ảnh chụp/point cloud trong bài nộp.
