@@ -29,3 +29,13 @@ lo3,s05f12,p12,Car,3,P4,Y,,,box,N,"pp_id=223; khoang cach ~30.5 m; P4 (Huong) kh
 lo3,s03f45,p36,Cyclist,3,P4,Y,E6,chinh,box,N,"pp_id=459; P4 (Huong) thay box nam tren bui cay, khong co Cyclist; cung dang voi box ma pp_id=548. Soi task 50 D25-N01-lo3-fixed, khop lo3_fixed.json 180 box; seed 01:lo3; ghi nhan 09:31 +0700. Vong 2 khong gay loi moi; P4 de xuat Hold do lo3 van con box ma."
 lo4,s02f27,p5,Car,3,P5,Y,E3,chinh,box,N,pp_id=8 mo luc 12/12 10:15; xe that nhung hop bi co nho (3.54x1.54x1.38m so voi than xe ~3.85x1.74x1.80m); xac minh lo4_fixed.json
 lo4,s03f52,p37,Car,3,P5,Y,E6,chinh,box,N,pp_id=677 score=0.30 mo luc 12/12 10:17; box ma khong co xe that; xac minh lo4_fixed.json
+lo1,s03f21,p9,Car,2,P2,Y,E6,,box,Y,"pp_id=766; theo bao cao P2 khong co vat that, da xoa. E2 chi la co script; khong ghi la loi da xac nhan."
+lo1,s03f49,p4,Cyclist,2,P2,Y,E6,,box,Y,"pp_id=457; theo bao cao P2 khong co vat that, da xoa."
+lo1,s03f49,p7,Cyclist,2,P2,Y,E7,,box,Y,"pp_id=823; P2 xac nhan lech tam va chinh; dx=-0.24629, dy=+0.33541, dz=-0.08986 m; L 2.08240->1.66305 m; yaw/W/H giu nguyen."
+lo1,s04f15,p16,Car,2,P2,Y,E6,,box,Y,"pp_id=113; theo bao cao P2 khong co xe that, da xoa; flags E3/E7 khong duoc doi thanh loi da xac nhan."
+lo2,s04f12,p15,Bus,2,P2,Y,,,box,Y,"CVAT-8242; P2 chinh tam va yaw: dx=-0.69281, dy=+0.04472 m; yaw 3.11110->3.02955 rad; L/W/H giu nguyen. E7 flag van con; bao cao P2 de P3 doi chieu vat that/che khuat, chua gan ma E1."
+lo2,s05f28,p2,Truck,2,P2,Y,,,box,N,"CVAT-8251; P2 xac nhan box khop, giu nguyen du co ung vien E7."
+lo2,s03f33,p6,Cyclist,2,P2,Y,E6,,box,Y,"Theo bao cao P2 khong co vat that, da xoa box."
+lo2,s01f44,p7,Car,2,P2,Y,,,box,Y,"CVAT-8169; P2 ban dau thay khop, sau do chinh tam va chot giu thay doi: dx=+0.21890, dy=+0.04692 m (dich 0.22388 m); L/W/H/z/yaw giu nguyen. E7 flag con; code chua duoc P2 xac nhan."
+lo6,s01f43,p36,Cyclist,3,P2,Y,E3,,box,Y,"pp_id=738; P2 thay kich thuoc chua om vat va da chinh trong task. L 1.93190->1.13153 m, H 1.74080->1.24057 m; W giu 0.77820 m; tam xyz tu (-19.98250,-9.54650,-0.08660) den (-19.83253,-9.54117,-0.33671) m; yaw giu 0.0355 rad. Chua co lo6_fixed.json chot; cho P1/P4 QC phien ban."
+lo6,s03f57,p31,Car,3,P2,Y,E6,,box,Y,pp_id=980; P2 xac nhan khong co xe that va da xoa tren task; cho P1/P4 chot phien ban lo6 truoc QC.
