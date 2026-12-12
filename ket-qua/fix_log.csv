@@ -6,3 +6,4 @@ lo3,box,Cyclist,yaw_rad,align_to_vehicle_heading,E1: huong box ban dau nguoc tre
 lo4,box s04f07:p8,Car,drop,s04f07:p8,"E6 box ma lo lung, P4 soi vong 2",1,"Car E2 0.267, n 135","Car E2 0.261, n 134",cho P5 vong 3
 lo4,box s02f06:p28,Cyclist,drop,s02f06:p28,"E6 box ma, P4 soi vong 2",1,"Cyclist E2 0.467, n 30","Cyclist E2 0.448, n 29",cho P5 vong 3
 lo4,box s02f27:p7,Car,move_manual,dxy 0.38 m (keo tay CVAT job 48),"E7 box truot khoi xe, P4 soi vong 2",1,Car median offset 0.146 m,Car median offset 0.128 m,cho P5 vong 3
+lo4,box s02f06:p28,Cyclist,restore_box,pp_id=268,"Hoan tac dong drop s02f06:p28: E6 chua xac nhan bang camera frame 0, khong mo them luot (cach B)",1,box da xoa (Cyclist n 29),box khoi phuc nguyen prelabel (Cyclist n 30),pp_id=268; s02f06 lo4_fixed.json == prelabel.json
