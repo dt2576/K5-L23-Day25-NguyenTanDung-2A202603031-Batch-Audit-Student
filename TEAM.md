@@ -1,4 +1,4 @@
-﻿# TEAM · Day 25
+# TEAM · Day 25
 
 - Mã nhóm: 01
 - Lớp: K5-L23
@@ -11,11 +11,11 @@ Mỗi lô được phân tích, sửa và xác minh bởi ba người khác nhau
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| 2A202603031 | Nguyễn Tấn Dũng | P1 | Trưởng nhóm, quản lý repository, phát triển script và điều phối sửa hàng loạt |
-| 2A202603146 | Ngô Thị Minh Quang | P2 | Đánh giá pre-label, lập kế hoạch audit, hướng dẫn và mã lỗi |
-| 2A202603176 | Bùi Kim Trại | P3 | Quản lý nhật ký, ngân sách audit, báo cáo lỗi model và defect ticket |
-| 2A202603143 | Hoàng Thu Hương | P4 | Kiểm định chất lượng, nghiệm thu và quyết định từng lô |
-| 2A202603147 | Nguyễn Trọng Hùng | P5 | Điều phối tiến độ, tổng hợp báo cáo và slide trình bày |
+| 202603031 | Nguyễn Tấn Dũng | P1 | Trưởng nhóm, quản lý repository, phát triển script và điều phối sửa hàng loạt |
+| 202603146 | Ngô Thị Minh Quang | P2 | Đánh giá pre-label, lập kế hoạch audit, hướng dẫn và mã lỗi |
+| 202603176 | Bùi Kim Trại | P3 | Quản lý nhật ký, ngân sách audit, báo cáo lỗi model và defect ticket |
+| 202603143 | Hoàng Thu Hương | P4 | Kiểm định chất lượng, nghiệm thu và quyết định từng lô |
+| 202603147 | Nguyễn Trọng Hùng | P5 | Điều phối tiến độ, tổng hợp báo cáo và slide trình bày |
 
 ## Chia vòng
 
